@@ -1,0 +1,4 @@
+{
+  "tipo": "Iluminación pública",
+  "descripcion": "La lámpara de la esquina del parque lleva 4 días sin funcionar, lo que genera inseguridad en la zona."
+} 
